@@ -44,7 +44,7 @@ Da IDE: **Push** / **Sync Changes** sul branch `main`.
 Effetti:
 
 - aggiorna GitHub
-- avvia il workflow **Deploy GitHub Pages** (se usi quella URL)
+- aggiorna [nilomb.github.io/corinth](https://nilomb.github.io/corinth/) dalla root di `main` (Pages è in modalità branch, non dal build Vite)
 
 **Non** aggiorna da solo [corinth.pages.dev](https://corinth.pages.dev/) (Cloudflare Pages è un passo a parte).
 

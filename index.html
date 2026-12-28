@@ -3753,6 +3753,15 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/cannon.js/0.6.2/cannon.min.js"></script>
 
+    <!-- GitHub Pages pubblica la root del repo (senza bundle Vite): risolve "partysocket". -->
+    <script type="importmap">
+      {
+        "imports": {
+          "partysocket": "./vendor/partysocket.js"
+        }
+      }
+    </script>
+
     <script type="module">
       import {
         applyMove,

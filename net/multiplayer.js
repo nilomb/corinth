@@ -5,7 +5,11 @@ const PARTY = "game-room";
 function partyHost() {
   const fromEnv = import.meta.env?.VITE_PARTY_HOST;
   if (typeof fromEnv === "string" && fromEnv.trim()) return fromEnv.trim();
-  return "127.0.0.1:8787";
+  const host = typeof location !== "undefined" ? location.hostname : "";
+  if (!host || host === "127.0.0.1" || host === "localhost") {
+    return "127.0.0.1:8787";
+  }
+  return "corinth.nilom.workers.dev";
 }
 
 export function getOrCreateClientId() {
